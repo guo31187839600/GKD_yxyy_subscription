@@ -16,12 +16,13 @@ apps.forEach((appConfig) => {
 });
 
 export default defineGkdSubscription({
-  id: 666,
-  name: 'AIsouler的GKD订阅-已停止维护',
-  version: 0,
-  author: 'AIsouler',
-  checkUpdateUrl: './AIsouler_gkd.version.json5',
-  supportUri: 'https://github.com/AIsouler/GKD_subscription/issues/new/choose',
+ id: 8410705,
+  name: '言笑晏晏',
+  version: 1,
+  author: 'yxyy',
+  updateUrl: "https://raw.gitmirror.com/guo31187839600/GKD_yxyy_subscription/main/dist/GKD_yxyy_subscription.json5",
+  checkUpdateUrl: './GKD_yxyy_subscription.version.json5',
+  supportUri: 'https://github.com/guo31187839600/GKD_yxyy_subscription/issues',
   categories,
   globalGroups,
   apps: rawApps,
