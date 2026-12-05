@@ -4,8 +4,8 @@
   "type": "module",
   "gkd": {
     "outDir": "dist",
-    "file": "AIsouler_gkd.json5",
-    "versionFile": "AIsouler_gkd.version.json5",
+    "file": "GKD_yxyy_subscription.json5",
+    "versionFile": "GKD_yxyy_subscription.version.json5",
     "changelog": "CHANGELOG.md",
     "README.md": "README.md"
   },
