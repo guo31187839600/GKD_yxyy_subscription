@@ -16,7 +16,7 @@ apps.forEach((appConfig) => {
 });
 
 export default defineGkdSubscription({
- id: 8410705,
+  id: 8410705,
   name: '言笑晏晏',
   version: 1,
   author: 'yxyy',
