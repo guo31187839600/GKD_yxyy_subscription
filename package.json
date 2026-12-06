@@ -1,5 +1,5 @@
 {
-  "name": "@aisouler/gkd_subscription",
+  "name": "gkd-yxyy-subscription",
   "version": "0.0.0",
   "type": "module",
   "gkd": {
@@ -29,10 +29,6 @@
     "*.json": [
       "prettier --cache --write"
     ]
-  },
-  "publishConfig": {
-    "access": "public",
-    "registry": "https://registry.npmjs.org/"
   },
   "files": [
     "./dist"

@@ -1,53 +1,35 @@
-# @AIsouler/GKD_subscription
+# GKD_yxyy_subscription（言笑晏晏）
 
 ---
 
-## 本仓库已停止维护
+## 这是什么
 
-> 2026.02.12
+一个 GKD 第三方订阅规则集：基于无障碍服务，在检测到开屏广告、弹窗广告、更新提示等界面时自动点击关闭。
 
-建议使用 [GKD订阅模板](https://github.com/gkd-kit/subscription-template) 构建自己的订阅，如果仅供个人使用，维护量其实很小，并不会占用您太多时间。
-
-本仓库包含大量早期不完善的规则，以及一些为兼容特殊场景、不同应用版本和不同系统环境而编写的非常抽象的规则，您可能并不需要这些规则，但它们可能会影响查询效率。
-
-最后，维护这个仓库已经2年时间了，期间也学会了不少东西，最初是凭借着一股热情在维持，但热情终究会耗尽，是时候说再见了。
+规则基础来自 [AIsouler/GKD_subscription](https://github.com/AIsouler/GKD_subscription)（作者已停止维护并归档），本仓库在其规则快照上继续使用与调整。
 
 ---
-
-## 声明
-
-- **禁止在国内平台传播**
-- **本仓库仅供本人学习使用**
-- **精力有限，随缘更新**
-
-## 说明
-
-- **致力于编写效率最高、误触最低、覆盖最全面的规则**
-
-- **已适配的规则需要等待发布更新才能生效，北京时间每天凌晨3点会自动发布更新，如果规则没有改动则不会发布更新，在 `GKD订阅界面` 下拉就能检测是否有更新 -> [点击查看更新日志](https://github.com/AIsouler/GKD_subscription/releases)**
-
-- **仅启用 `开屏广告` 一类规则，其它所有规则均需用户手动打开，规则类别里可以批量开启某一类规则，建议按需开启规则，不要无脑开启规则，开启过多规则可能造成规则阻塞从而导致规则触发缓慢甚至不触发，并且规则开启越多耗电也越多 -> [点击查看耗电说明](https://gkd.li/guide/faq#power)**
-
-- **请求适配或报告问题 -> [点击反馈](https://github.com/AIsouler/GKD_subscription/issues/new/choose)**
-
-- **交流讨论（不要在这里反馈） -> [点击查看或开启讨论](https://github.com/AIsouler/GKD_subscription/discussions)**
-
-- **欢迎贡献规则，提交pr前请确认您已仔细阅读 [贡献指南](./CONTRIBUTING.md) 和 [API文档](https://gkd.li/api/)，规则编写可参考 [个人收集的通用规则以及适用场景](./Selectors.md)**
 
 ## 订阅
 
-复制以下任意一个链接到 GKD 即可使用本订阅规则
+复制以下任意一个链接，在 GKD → 订阅 → 右上角 + → 粘贴链接导入
 
-- npmmirror源（国内镜像，推荐大陆用户使用）
+- GitHub 源（默认，与订阅内的更新地址一致）
 
 ```txt
-https://registry.npmmirror.com/@aisouler/gkd_subscription/latest/files/dist/AIsouler_gkd.json5
+https://raw.githubusercontent.com/guo31187839600/GKD_yxyy_subscription/main/dist/GKD_yxyy_subscription.json5
 ```
 
-- GitHub源
+- jsDelivr 源（大陆网络打不开 GitHub 时用）
 
 ```txt
-https://raw.githubusercontent.com/AIsouler/GKD_subscription/main/dist/AIsouler_gkd.json5
+https://cdn.jsdelivr.net/gh/guo31187839600/GKD_yxyy_subscription@main/dist/GKD_yxyy_subscription.json5
+```
+
+- gh-proxy 源（备用）
+
+```txt
+https://gh-proxy.com/https://raw.githubusercontent.com/guo31187839600/GKD_yxyy_subscription/main/dist/GKD_yxyy_subscription.json5
 ```
 
 - 当前版本: v--VERSION--
@@ -56,30 +38,38 @@ https://raw.githubusercontent.com/AIsouler/GKD_subscription/main/dist/AIsouler_g
 
 - 查看 [适配 APP 列表](./dist/README.md)
 
-- 使用 [GKD订阅模板](https://github.com/gkd-kit/subscription-template) 快速构建自己的订阅
-
 - 如何编写订阅/贡献此项目 -> [CONTRIBUTING.md](./CONTRIBUTING.md)
 
-## 交流群
+## 说明
 
-- TG群组：<https://t.me/+8L4eHePgYEZmY2M9>
+- **默认只启用 `开屏广告` 一类规则**，其余（更新提示、局部广告、全屏广告、权限提示等）需要在 GKD 里手动打开，建议按需开启。规则开得越多，查询越慢、耗电越高 -> [耗电说明](https://gkd.li/guide/faq#power)
+
+- **北京时间每天凌晨 3 点自动构建发布**，规则无改动则不发版；在 GKD 订阅界面下拉即可检测更新 -> [更新日志](https://github.com/guo31187839600/GKD_yxyy_subscription/releases)
+
+- **全局规则只对不在黑名单里的应用生效**（微信、支付宝、GKD 自身等 348 个应用已在 `src/globalDefaultApps.ts` 中排除）
+
+- **已知限制**：本订阅定义了 11 个规则分类，但现有 2000 多个规则组尚未绑定分类，因此在 GKD「规则类别」里按类批量开关暂时不生效，只能逐个应用或逐个规则组开关
+
+- **请求适配或报告问题 -> [点击反馈](https://github.com/guo31187839600/GKD_yxyy_subscription/issues)**
+
+- **欢迎贡献规则**，提交 PR 前请先阅读 [贡献指南](./CONTRIBUTING.md) 和 [API 文档](https://gkd.li/api/)，规则写法可参考 [Selectors.md](./Selectors.md)
+
+## 来源与声明
+
+- 规则来自 [AIsouler/GKD_subscription](https://github.com/AIsouler/GKD_subscription)（已归档停止维护，原作者声明：禁止在国内平台传播、仅供学习使用），以及 [gkd-kit/subscription](https://github.com/gkd-kit/subscription) 等社区的公开规则
+- 上游停更后，规则会随 App 改版逐步失效，本订阅只做力所能及的修补，不保证覆盖率
+- 所有规则仅供学习与个人使用，请勿用于商业用途
 
 ## 其他
 
-- 在 [GKD官网](https://gkd.li/) 查看 [GKD基础使用教程](https://gkd.li/guide/) 、[常见问题](https://gkd.li/guide/faq) 以及 [API文档](https://gkd.li/api/)
+- [GKD 官网](https://gkd.li/)｜[基础使用教程](https://gkd.li/guide/)｜[常见问题](https://gkd.li/guide/faq)｜[API 文档](https://gkd.li/api/)
 
-- 查看 [规则编写教程](https://github.com/Snoopy1866/notebook/blob/main/04%20Others/GKD%20%E8%A7%84%E5%88%99%E7%BC%96%E5%86%99%E6%95%99%E7%A8%8B/gkd-rule-tutorial.md) By [@Snoopy1866](https://github.com/Snoopy1866)
+- 使用 [GKD订阅模板](https://github.com/gkd-kit/subscription-template) 可以快速构建自己的订阅
 
-- 使用 [GKD网页审查工具增强脚本](https://github.com/adproqwq/MakeGKDInspectBetter) 可以高度自定义从网页复制出来的规则，提高规则编写效率
+- 使用 [GKD网页审查工具增强脚本](https://github.com/adproqwq/MakeGKDInspectBetter) 可以提高规则编写效率
 
-## 感谢以下项目
+## 感谢
 
-[gkd-kit/subscription](https://github.com/gkd-kit/subscription)
-
-## 感谢以下开发者的贡献
-
-![img](https://contrib.rocks/image?repo=AIsouler/GKD_subscription&_v=--VERSION--)
-
-## Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=AIsouler/GKD_subscription&type=Date)](https://star-history.com/#AIsouler/GKD_subscription&Date)
+- [gkd-kit/gkd](https://github.com/gkd-kit/gkd) — 应用本体
+- [AIsouler/GKD_subscription](https://github.com/AIsouler/GKD_subscription) — 本订阅的规则基础
+- [gkd-kit/subscription-template](https://github.com/gkd-kit/subscription-template) — 仓库模板

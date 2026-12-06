@@ -20,7 +20,8 @@ export default defineGkdSubscription({
   name: '言笑晏晏',
   version: 1,
   author: 'yxyy',
-  updateUrl: "https://raw.gitmirror.com/guo31187839600/GKD_yxyy_subscription/main/dist/GKD_yxyy_subscription.json5",
+  updateUrl:
+    'https://raw.githubusercontent.com/guo31187839600/GKD_yxyy_subscription/main/dist/GKD_yxyy_subscription.json5',
   checkUpdateUrl: './GKD_yxyy_subscription.version.json5',
   supportUri: 'https://github.com/guo31187839600/GKD_yxyy_subscription/issues',
   categories,
