@@ -9,7 +9,7 @@ export default defineGkdApp({
       name: '开屏广告',
       matchRoot: true,
       fastQuery: true,
-      //matchTime: 10000, 从桌面小组件进入哔哩哔哩观看视频后，退出返回到哔哩哔哩首页时会跳出开屏广告
+      //matchTime: 6000, 从桌面小组件进入哔哩哔哩观看视频后，退出返回到哔哩哔哩首页时会跳出开屏广告
       actionMaximum: 2, // 可能连续出现两次 https://github.com/AIsouler/GKD_subscription/issues/1280
       resetMatch: 'app',
       priorityTime: 10000,

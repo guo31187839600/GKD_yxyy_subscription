@@ -489,7 +489,7 @@ export default defineGkdApp({
     {
       key: 24,
       name: '开屏广告-小程序开屏广告',
-      matchTime: 10000,
+      matchTime: 6000,
       actionMaximum: 1,
       resetMatch: 'app',
       priorityTime: 10000,

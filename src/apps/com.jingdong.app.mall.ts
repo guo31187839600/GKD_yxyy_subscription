@@ -7,7 +7,7 @@ export default defineGkdApp({
     {
       key: 0,
       name: '开屏广告',
-      matchTime: 10000,
+      matchTime: 6000,
       actionMaximum: 1,
       resetMatch: 'app',
       actionMaximumKey: 0,

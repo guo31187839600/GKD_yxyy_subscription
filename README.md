@@ -32,9 +32,9 @@ https://cdn.jsdelivr.net/gh/guo31187839600/GKD_yxyy_subscription@main/dist/GKD_y
 https://gh-proxy.com/https://raw.githubusercontent.com/guo31187839600/GKD_yxyy_subscription/main/dist/GKD_yxyy_subscription.json5
 ```
 
-- 当前版本: v2
+- 当前版本: v3
 
-- 当前订阅文件已适配 886 个应用，共有 2074 应用规则组，3 全局规则组
+- 当前订阅文件已适配 59 个应用，共有 341 应用规则组，3 全局规则组
 
 - 查看 [适配 APP 列表](./dist/README.md)
 

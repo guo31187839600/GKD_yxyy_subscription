@@ -316,7 +316,7 @@ export default defineGkdApp({
       key: 10,
       name: '开屏广告-微信小程序',
       fastQuery: true,
-      matchTime: 10000,
+      matchTime: 6000,
       forcedTime: 10000,
       // actionMaximum: 1, // 经常需要点2次，首次点击过早大概率跳不过
       priorityTime: 10000,
