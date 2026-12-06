@@ -12,13 +12,13 @@ export default defineGkdGlobalGroups([
     desc: '关闭打开应用时的开屏广告',
     order: OPEN_AD_ORDER,
     fastQuery: true,
-    matchTime: 10000,
+    matchTime: 6000,
     actionMaximum: 2,
     resetMatch: 'app',
-    forcedTime: 10000,
+    forcedTime: 6000,
     actionCdKey: 0,
     actionMaximumKey: 0,
-    priorityTime: 10000,
+    priorityTime: 6000,
     disableIfAppGroupMatch: '开屏广告',
     rules: [
       {
@@ -94,6 +94,8 @@ export default defineGkdGlobalGroups([
     key: 1,
     name: '更新提示-全局',
     desc: '关闭应用的更新弹窗',
+    // 默认关闭：全局规则会在每个应用前台持续查询，只为开屏广告省电时这里应保持关闭
+    enable: false,
     order: UPDATE_PROMPT_ORDER,
     fastQuery: true,
     matchTime: 10000,
@@ -136,6 +138,8 @@ export default defineGkdGlobalGroups([
     key: 2,
     name: '青少年模式-全局',
     desc: '关闭应用的青少年模式弹窗',
+    // 默认关闭：理由同上
+    enable: false,
     order: YOUTH_MODE_ORDER,
     fastQuery: true,
     matchTime: 10000,
